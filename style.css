@@ -1,0 +1,173 @@
+:root {
+  --night: #081b3a;
+  --panel: #12315f;
+  --gold: #ffd166;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(35, 7, 136);
+  color: white;
+  font-family: Verdana, sans-serif;
+  line-height: 1.6;
+}
+body nav {
+  width: 98%;
+  height: 20vh;
+  margin: 20px auto;
+  background: var(--panel);
+  border: 3px solid var(--gold);
+  border-radius: 50px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+body nav h1 {
+  color: var(--gold);
+}
+body nav .sites {
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+body nav .sites a {
+  text-decoration: none;
+  color: gold;
+  border-radius: 10px;
+}
+body main {
+  width: 90vw;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 0 auto;
+}
+body main .main-images {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px;
+}
+body main .main-images img {
+  flex: 1 1 250px;
+  min-width: 0;
+  max-width: 350px;
+  height: 580px;
+  margin-bottom: 0;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px;
+}
+body main h1 {
+  color: gold;
+}
+body main .tree {
+  width: 70%;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+body main h2 {
+  color: gold;
+  font-size: 30px;
+}
+body main .stage3 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+body main .stage3 .box-1 {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 30px;
+}
+body main .stage3 .box-1 .img-1 {
+  width: 35%;
+  border-radius: 20px;
+}
+body main .decorated-houses {
+  width: 90%;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+body main .decorated-houses img {
+  width: 100%;
+  height: 280px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+body main .two-images {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 20px;
+}
+body main .two-images img {
+  width: 45%;
+  height: 90%;
+  border-radius: 20px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+@media screen and (orientation: landscape) {
+  body nav .sites a {
+    transition: all 0.5s;
+  }
+  body nav .sites a:hover {
+    background-color: gold;
+    color: #12315f;
+  }
+  body main .main-images img {
+    transition: all 0.5s;
+  }
+  body main .main-images img:hover {
+    transform: scale(1.03);
+  }
+  body main .tree {
+    transition: all 0.5s;
+  }
+  body main .tree:hover {
+    transform: scale(1.02);
+  }
+  body main .box-1 img {
+    transition: all 0.5s;
+  }
+  body main .box-1 img:hover {
+    transform: scale(1.05);
+  }
+  body main .two-images img {
+    transition: all 0.5s;
+  }
+  body main .two-images img:hover {
+    transform: scale(1.03);
+  }
+}/*# sourceMappingURL=style.css.map */

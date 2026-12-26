@@ -1,0 +1,199 @@
+:root {
+  --night: #081b3a;
+  --panel: #12315f;
+  --gold: #ffd166;
+}
+
+@mixin df($num1, $num2, $num3) {
+  display: flex;
+  flex-direction: $num1;
+  justify-content: $num2;
+  align-items: $num3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(35, 7, 136);
+  color: white;
+  font-family: Verdana, sans-serif;
+  line-height: 1.6;
+
+  nav {
+    width: 98%;
+    height: 20vh;
+    margin: 20px auto;
+    background: var(--panel);
+    border: 3px solid var(--gold);
+    border-radius: 50px;
+    text-align: center;
+    @include df(column, space-evenly, center);
+
+    h1 {
+      color: var(--gold);
+    }
+
+    .sites {
+      width: 90%;
+      @include df(row, space-evenly, center);
+
+      a {
+        text-decoration: none;
+        color: gold;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  main {
+    width: 90vw;
+    height: auto;
+    @include df(column, space-evenly, center);
+    margin: 0 auto;
+
+    .main-images {
+      width: 100%;
+      height: auto;
+      @include df(row, space-evenly, center);
+      gap: 20px;
+
+      img {
+        flex: 1 1 250px;
+        min-width: 0;
+        max-width: 350px;
+        height: 580px;
+        margin-bottom: 0;
+        object-fit: cover;
+        border-radius: 20px;
+      }
+    }
+
+    h1 {
+      color: gold;
+    }
+
+    .tree {
+      width: 70%;
+      border-radius: 20px;
+      margin-bottom: 20px;
+
+    }
+
+    h2 {
+      color: gold;
+      font-size: 30px;
+    }
+
+    .stage3 {
+      width: 100%;
+      height: 100%;
+      @include df(column, space-evenly, center);
+
+      .box-1 {
+        width: 100%;
+        height: 50%;
+        @include df(row, space-evenly, center);
+        margin-bottom: 30px;
+
+        .img-1 {
+          width: 35%;
+          border-radius: 20px;
+        }
+      }
+    }
+
+    .decorated-houses {
+      width: 90%;
+      padding: 15px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+
+      img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover; // crops instead of stretching
+        display: block;
+        border-radius: 8px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+      }
+    }
+
+    .two-images{
+      width: 100%;
+      height: 60vh;
+      @include df(row, space-evenly, center);
+      margin-bottom: 20px;
+
+      img{
+        width: 45%;
+        height: 90%;
+        border-radius: 20px;
+        object-fit: cover;
+      }
+    }
+  }
+}
+
+@media screen and (orientation: landscape) {
+
+  // animation on hover
+  body {
+    nav {
+      .sites {
+        a {
+          transition: all 0.5s;
+
+          &:hover {
+            background-color: gold;
+            color: #12315f;
+          }
+        }
+      }
+    }
+
+    main {
+      .main-images {
+        img {
+          transition: all 0.5s;
+
+          &:hover {
+            transform: scale(1.03);
+          }
+        }
+      }
+
+      .tree {
+        transition: all 0.5s;
+
+        &:hover {
+          transform: scale(1.02);
+        }
+      }
+
+      .box-1 {
+        img {
+          transition: all 0.5s;
+
+          &:hover {
+            transform: scale(1.05);
+          }
+        }
+      }
+
+      .two-images{
+        img{
+          transition: all 0.5s;
+
+          &:hover{
+            transform: scale(1.03);
+          }
+        }
+      }
+    }
+  }
+}
